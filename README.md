@@ -48,10 +48,13 @@
 - [shell-texturing](https://github.com/Neokoldstudio/shell-texturing) — 用多层纹理模拟毛发、苔藓等蓬松表面的 Godot 3D 着色器。
 - [pixelfx](https://github.com/patch-gg/pixelfx) — 由代码实现的像素特效库，涵盖火焰、爆炸、天气和界面效果，可在线预览、改色和导出精灵表。
 - [Blur Playground](https://github.com/aras-p/blur-playground) — 用 WebGPU 对比和测试多种图像模糊算法，包含适合大模糊半径并支持分别调节横纵方向的 Smol Gaussian。
+- [Universal Transition Shader](https://github.com/cashew-olddew/Universal-Transition-Shader) — 将方向擦除、径向擦除、形状揭幕和溶解等效果整合到同一个可配置的 Godot 转场着色器中。
+- [LutLight2D](https://github.com/NullTale/LutLight2D) — 面向 Unity URP 2D 的像素画光照工具，为调色板中的每种颜色设置明暗色阶，再根据光照亮度查表换色，保留自定义调色板的风格。
 
 ### 音效
 
 - [Lumina SFX](https://github.com/LuminaBench/lumina-sfx) — 面向编程助手的离线音效工具，支持编辑和叠加音效，并导出 WAV。
+- [earshot](https://github.com/Leonxlnx/earshot) — 面向编程助手的音效工具，可根据自然语言描述用代码合成音效，在本地 CPU 上运行并导出 WAV。
 
 ### 游戏引擎与开发工具包
 
@@ -69,6 +72,7 @@
 ### 专题博客
 
 - [SpriteCook Blog](https://www.spritecook.ai/blog) — 面向 2D 游戏开发的像素美术和技术教程，覆盖精灵动画、瓦片地图、平台跳跃手感、相机跟随、光照和特效，多篇附有 Godot 实现或 Unity 设置。
+- [Red Blob Games](https://www.redblobgames.com/) — Amit Patel 的交互式游戏算法教程，用可操作的图解讲解 A* 寻路、流场寻路、六边形网格和程序化地图生成。
 
 ### 相机、移动与物理模拟
 
