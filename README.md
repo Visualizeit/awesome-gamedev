@@ -28,6 +28,8 @@
 - [pixel-sprite-generator](https://github.com/zfedoran/pixel-sprite-generator) — 用组合算法生成复古像素精灵的 JavaScript 库。
 - [sprite-stacking](https://github.com/danielwh2/sprite-stacking) — 面向 AI 编程助手的技能，从四张正交像素视图提取分层切片，再叠放渲染出可旋转的伪 3D 精灵。
 - [pxl（claude-pxl 分支）](https://github.com/augusto-scarvalho/claude-pxl) — 用 JavaScript 或 TypeScript 绘制像素画，支持浏览器实时预览，并可导出精灵表、GIF、法线贴图和 Aseprite 文件。
+- [Codixel](https://github.com/mankidev/codixel) — 用于制作像素画的 Claude Code 技能，提供从参考图到游戏精灵、角色动画和火焰、烟雾等特效的工作流程，强调逐帧检查和在游戏场景中预览。
+- [Pixelbolt](https://github.com/skulitom/Pixelbolt) — 用可编辑的 JSON 配方生成像素精灵、瓦片和动画特效，提供 CLI、MCP 和本地浏览器编辑器，可导出精灵表、纹理图集、APNG 和 GIF。
 
 ### 2D 角色动画
 
@@ -66,6 +68,7 @@
 ### 素材包
 
 - [Isometric Exteriors PHC（Pixel Heat City）](https://pixel-salvaje.itch.io/phc-pixel-heat-city) — 制作中的等距像素城市室外素材包，包含建筑、车辆和一名带八方向动画的 32 像素角色。
+- [PVFX Foundry](https://nerijs.itch.io/pvfx-foundry) — 收录 353 种 CC0 像素特效，提供透明精灵表和 JSON 元数据，可在浏览器中预览、改色和调整形状，并导出为 Godot、Unity、Phaser 等工具可用的格式。
 
 ## 教程、文章与博客
 
