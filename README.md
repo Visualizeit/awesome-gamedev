@@ -76,6 +76,7 @@
 
 - [SpriteCook Blog](https://www.spritecook.ai/blog) — 面向 2D 游戏开发的像素美术和技术教程，覆盖精灵动画、瓦片地图、平台跳跃手感、相机跟随、光照和特效，多篇附有 Godot 实现或 Unity 设置。
 - [Red Blob Games](https://www.redblobgames.com/) — Amit Patel 的交互式游戏算法教程，用可操作的图解讲解 A* 寻路、流场寻路、六边形网格和程序化地图生成。
+- [SLYNYRD Pixelblog Catalogue](https://www.slynyrd.com/pixelblog-catalogue) — Raymond Schlitter 的像素美术教程目录，涵盖俯视角色动画、行走与攻击动作、瓦片、等距场景和风景背景，也有《银河战士》《恶魔城》等游戏的美术案例分析。
 
 ### 相机、移动与物理模拟
 
