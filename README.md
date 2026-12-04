@@ -30,6 +30,7 @@
 - [pxl（claude-pxl 分支）](https://github.com/augusto-scarvalho/claude-pxl) — 用 JavaScript 或 TypeScript 绘制像素画，支持浏览器实时预览，并可导出精灵表、GIF、法线贴图和 Aseprite 文件。
 - [Codixel](https://github.com/mankidev/codixel) — 用于制作像素画的 Claude Code 技能，提供从参考图到游戏精灵、角色动画和火焰、烟雾等特效的工作流程，强调逐帧检查和在游戏场景中预览。
 - [Pixelbolt](https://github.com/skulitom/Pixelbolt) — 用可编辑的 JSON 配方生成像素精灵、瓦片和动画特效，提供 CLI、MCP 和本地浏览器编辑器，可导出精灵表、纹理图集、APNG 和 GIF。
+- [pixelcore](https://github.com/xikhar/pixelcore) — 面向 AI 编程助手的像素游戏与动画制作技能，内置 WebGL2 引擎，可用分层场景、材质和动态光照制作像素画面与循环动画。
 
 ### 2D 角色动画
 
@@ -69,6 +70,7 @@
 
 - [Isometric Exteriors PHC（Pixel Heat City）](https://pixel-salvaje.itch.io/phc-pixel-heat-city) — 制作中的等距像素城市室外素材包，包含建筑、车辆和一名带八方向动画的 32 像素角色。
 - [PVFX Foundry](https://nerijs.itch.io/pvfx-foundry) — 收录 353 种 CC0 像素特效，提供透明精灵表和 JSON 元数据，可在浏览器中预览、改色和调整形状，并导出为 Godot、Unity、Phaser 等工具可用的格式。
+- [Valley 植物图鉴](https://valley.kogus.dev/catalog/) — 根据真实植物的形态程序化生成的 3D 草花目录，收录 28 个物种，每种提供两个可下载的 GLB 模型，并附花朵或花穗特写和植物志链接。
 
 ## 教程、文章与博客
 
@@ -77,6 +79,7 @@
 - [SpriteCook Blog](https://www.spritecook.ai/blog) — 面向 2D 游戏开发的像素美术和技术教程，覆盖精灵动画、瓦片地图、平台跳跃手感、相机跟随、光照和特效，多篇附有 Godot 实现或 Unity 设置。
 - [Red Blob Games](https://www.redblobgames.com/) — Amit Patel 的交互式游戏算法教程，用可操作的图解讲解 A* 寻路、流场寻路、六边形网格和程序化地图生成。
 - [SLYNYRD Pixelblog Catalogue](https://www.slynyrd.com/pixelblog-catalogue) — Raymond Schlitter 的像素美术教程目录，涵盖俯视角色动画、行走与攻击动作、瓦片、等距场景和风景背景，也有《银河战士》《恶魔城》等游戏的美术案例分析。
+- [The Blog of Maxime Heckel](https://blog.maximeheckel.com/) — 涵盖着色器、Web 实时 3D 和前端开发的技术博客，结合交互式演示、可视化和分步讲解介绍图形技术。
 
 ### 相机、移动与物理模拟
 
